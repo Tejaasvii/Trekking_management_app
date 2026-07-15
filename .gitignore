@@ -1,0 +1,7 @@
+backend/venv/
+backend/instance/*.db
+backend/instance/exports/*.csv
+backend/instance/reports/*.html
+__pycache__/
+*.pyc
+.DS_Store
